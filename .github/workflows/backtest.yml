@@ -1,0 +1,28 @@
+name: Explorer Backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Jumlah hari data harian (maks ± 1500)"
+        default: "730"
+      coins:
+        description: "Jumlah perp teratas (0 = semua)"
+        default: "0"
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python backtest.py --days ${{ inputs.days }} --coins ${{ inputs.coins }} | tee hasil_backtest.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hasil-backtest
+          path: hasil_backtest.txt
