@@ -1147,8 +1147,12 @@ def main():
     try:
         if a.mode in ("auto", "monitor"):
             monitor(cfg, st, hist, notifier)
-        if a.mode in ("scan", "report") or (
-                a.mode == "auto" and st.get("last_scan") != today_wib(ms) and wib(ms).hour >= cfg["scan_hour_wib"]):
+        # scan harian = run pertama SETELAH jam 07:00 WIB (candle harian baru close), walau sudah ada scan manual
+        # sebelum jam 07:00 di tanggal yang sama
+        d = wib(ms)
+        scan_time = int(d.replace(hour=cfg["scan_hour_wib"], minute=0, second=0, microsecond=0).timestamp() * 1000)
+        due = ms >= scan_time and st.get("last_scan_ms", 0) < scan_time
+        if a.mode in ("scan", "report") or (a.mode == "auto" and due):
             scan(cfg, st, hist, cache, notifier, force_report=a.mode == "report")
     finally:
         # bersihkan sinyal lama yang sudah ditutup (> 120 hari) dari state; jurnal tetap lengkap
