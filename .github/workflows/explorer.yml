@@ -1,0 +1,49 @@
+name: Explorer Bot
+
+on:
+  # Dipicu dari cron-job.org tiap 15 menit (24 jam).
+  #   - tiap run: pantau harga sinyal aktif & watchlist (pengingat cicilan / TP / SL)
+  #   - run pertama setelah 07:00 WIB: scan penuh harian (+ laporan mingguan tiap Senin)
+  # Bisa juga dijalankan manual lewat tombol "Run workflow".
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto = normal | scan = paksa scan sekarang | monitor = pantau harga saja | report = laporan mingguan sekarang"
+        type: choice
+        options: [auto, scan, monitor, report]
+        default: auto
+
+permissions:
+  contents: write
+
+concurrency:
+  group: explorer-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python explorer.py --mode ${{ inputs.mode || 'auto' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Simpan state (sinyal aktif, jurnal, riwayat)
+        if: always()
+        run: |
+          git config user.name "explorer-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "update state [skip ci]"
+          git pull -q --rebase --autostash || true
+          git push -q
