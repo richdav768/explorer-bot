@@ -134,6 +134,7 @@
 "SOPH":"sophon",
 "SPOT:DRV":"derive",
 "SPOT:EQANT":"anthropic-eqx-tokenized-stock",
+"SPOT:HPENGU":null,
 "SPOT:HXMR":null,
 "SPOT:KNTQ":"kinetiq",
 "SPOT:NVDAX":"nvidia-xstock",
@@ -326,6 +327,124 @@
 "symbol":"AAVE",
 "twitter":"aave"
 },
+"aero":{
+"about":"Aero is the unified liquidity layer for all of Ethereum: a cross-network digital asset exchange delivering institutional-grade execution, efficiency, and automation.",
+"categories":[
+"Decentralized Exchange (DEX)",
+"Decentralized Finance (DeFi)",
+"Base Ecosystem"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aero-volatile-base",
+"binance",
+"bingx",
+"bitget",
+"bithumb",
+"bybit_spot",
+"crypto_com",
+"gate",
+"gdax",
+"huobi",
+"kraken",
+"kucoin",
+"lbank",
+"matcha_base",
+"mxc",
+"okex",
+"uniswap-v3-base",
+"upbit",
+"xt"
+],
+"fetched":1797984280,
+"github":[
+"https://github.com/dromos-labs"
+],
+"homepage":"https://app.aero.xyz/",
+"id":"aero",
+"n_tickers":52,
+"name":"Aero",
+"platforms":{
+"base":"0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
+},
+"symbol":"AERO",
+"twitter":"aeroxyz"
+},
+"aixbt":{
+"about":"AIXBT is an AI agent and driven crypto market intelligence platform designed to provide token holders with a strategic edge in the rapidly evolving crypto space.",
+"categories":[
+"Artificial Intelligence (AI)",
+"Solana Ecosystem",
+"Meme",
+"Ethereum Ecosystem",
+"Base Ecosystem",
+"AI Meme",
+"AI Agents",
+"Virtuals Protocol Ecosystem",
+"Binance Alpha Spotlight",
+"DeFAI",
+"Base Native"
+],
+"exchanges":[
+"aerodrome-base",
+"biconomy",
+"binance",
+"binance_us",
+"bingx",
+"bit2me",
+"bitkan",
+"bitkub",
+"bitlo",
+"bitrue",
+"bittime",
+"bitunix",
+"bitvavo",
+"bitvenus_spot",
+"blofin_spot",
+"btcturk",
+"bybit_spot",
+"bydfi",
+"cex",
+"coinw",
+"gate",
+"hibt",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"niza-global",
+"okex",
+"orangex",
+"pancakeswap-v3-base",
+"paribu",
+"raydium2",
+"thirdfy",
+"toobit",
+"uniswap-v2-base",
+"uniswap-v3-base",
+"uniswap_v3",
+"whitebit",
+"xt"
+],
+"fetched":1797984219,
+"github":[
+"https://github.com/aixbt"
+],
+"homepage":"https://aixbt.tech",
+"id":"aixbt",
+"n_tickers":66,
+"name":"aixbt",
+"platforms":{
+"base":"0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+"ethereum":"0x0d37af9d8ae74f35f3a38bd2a08fcb29890ca6d2",
+"solana":"14zP2ToQ79XWvc7FQpm4bRnp9d6Mp1rFfsUW3gpLcRX"
+},
+"symbol":"AIXBT",
+"twitter":"aixbt_agent"
+},
 "algorand":{
 "about":"Algorand is a scalable, secure, and decentralized digital currency and smart contract platform.",
 "categories":[
@@ -484,6 +603,69 @@
 },
 "symbol":"ALT",
 "twitter":"alt_layer"
+},
+"anime":{
+"about":"Backed by Azuki, the premier Web3 anime brand, ANIME empowers one billion global fans to shape and own the future of anime culture.",
+"categories":[
+"NFT",
+"Meme",
+"Arbitrum Ecosystem",
+"Ethereum Ecosystem",
+"Anime-Themed",
+"Binance HODLer Airdrops",
+"Airdropped Tokens by NFT Projects"
+],
+"exchanges":[
+"azbit",
+"binance",
+"bitget",
+"bitkan",
+"bitkub",
+"bitlo",
+"bitrue",
+"bitunix",
+"bitvavo",
+"bitvenus_spot",
+"btcturk",
+"btse",
+"bybit-eu",
+"bybit_spot",
+"cex",
+"coinw",
+"crypto_com",
+"deepcoin",
+"gate",
+"grovex",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"paribu",
+"toko_crypto",
+"toobit",
+"uniswap-v4-ethereum",
+"uniswap_v3_arbitrum",
+"upbit",
+"weex",
+"whitebit"
+],
+"fetched":1797984228,
+"github":[],
+"homepage":"https://www.anime.xyz/",
+"id":"anime",
+"n_tickers":49,
+"name":"Animecoin",
+"platforms":{
+"arbitrum-one":"0x37a645648df29205c6261289983fb04ecd70b4b3",
+"ethereum":"0x4dc26fc5854e7648a064a4abd590bbe71724c277"
+},
+"symbol":"ANIME",
+"twitter":"animecoin"
 },
 "apecoin":{
 "about":"APE fuels culture.",
@@ -853,6 +1035,97 @@
 "symbol":"AR",
 "twitter":"arweaveeco"
 },
+"aster-2":{
+"about":"Aster is a next-generation decentralized perpetual exchange that combines non-custodial trading with advanced features like hidden orders and multi-chain support.",
+"categories":[
+"Decentralized Exchange (DEX)",
+"Exchange-based Tokens",
+"Decentralized Finance (DeFi)",
+"BNB Chain Ecosystem",
+"Perpetuals",
+"Made in China"
+],
+"exchanges":[
+"aivora-exchange",
+"aster-spot",
+"biconomy",
+"bigone",
+"binance",
+"binance_us",
+"bingx",
+"bitazza",
+"bitcastle",
+"bitdelta",
+"bitget",
+"bitkan",
+"bitlo",
+"bitrue",
+"bitstamp",
+"bittime",
+"bitunix",
+"bitvavo",
+"blofin_spot",
+"btcc",
+"btcturk",
+"btse",
+"bybit-eu",
+"bybit_spot",
+"bydfi",
+"byte-exchange",
+"coinspro",
+"coinup",
+"coinw",
+"cryptology",
+"gate",
+"gdax",
+"hibt",
+"hotcoin_global",
+"huobi",
+"indodax",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"levex",
+"mudrex",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"pancakeswap-infinity-clmm",
+"pancakeswap-v3-bsc",
+"pancakeswap_new",
+"paribu",
+"phemex",
+"pionex",
+"thena-v3",
+"toko_crypto",
+"toobit",
+"uniswap-bsc",
+"uniswap-v4-bsc",
+"vindax",
+"webot",
+"websea",
+"weex",
+"whitebit",
+"xt",
+"zoomex"
+],
+"fetched":1797984261,
+"github":[
+"https://github.com/asterdex/api-docs"
+],
+"homepage":"https://www.asterdex.com/en",
+"id":"aster-2",
+"n_tickers":100,
+"name":"Aster",
+"platforms":{
+"binance-smart-chain":"0x000ae314e2a2172a039b26378814c252734f556a"
+},
+"symbol":"ASTER",
+"twitter":"Aster_DEX"
+},
 "avalanche-2":{
 "about":"Avalanche is a high throughput smart contract blockchain&nbsp;platform.",
 "categories":[
@@ -949,6 +1222,289 @@
 "platforms":{},
 "symbol":"AVAX",
 "twitter":"avax"
+},
+"avantis":{
+"about":"Veranta is the largest RWA perps DEX in DeFi, built on and backed by Base.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"Derivatives",
+"Perpetuals",
+"Base Ecosystem",
+"Binance HODLer Airdrops",
+"Binance Alpha Spotlight",
+"Made in USA",
+"Base Native"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aerodrome-slipstream",
+"biconomy",
+"binance",
+"bitget",
+"bitkan",
+"bitrue",
+"bitstamp",
+"bitunix",
+"bitvavo",
+"blofin_spot",
+"btcturk",
+"bybit-eu",
+"bybit_spot",
+"cex",
+"coinup",
+"crypto_com",
+"gate",
+"gdax",
+"hibt",
+"hotcoin_global",
+"hydrex-integral",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"okex",
+"ourbit",
+"paribu",
+"toobit",
+"uniswap-v3-base",
+"upbit",
+"webot",
+"whitebit",
+"xbo_com",
+"xt"
+],
+"fetched":1797984264,
+"github":[
+"https://github.com/Avantis-Labs/avantis_trader_sdk"
+],
+"homepage":"https://www.veranta.xyz",
+"id":"avantis",
+"n_tickers":62,
+"name":"Veranta",
+"platforms":{
+"base":"0x696f9436b67233384889472cd7cd58a6fb5df4f1"
+},
+"symbol":"AVNT",
+"twitter":"verantaxyz"
+},
+"axie-infinity":{
+"about":"AXS is the governance token for the Axie Infinity game.",
+"categories":[
+"Gaming (GameFi)",
+"NFT",
+"BNB Chain Ecosystem",
+"Axie Infinity Ecosystem",
+"Metaverse",
+"Play To Earn",
+"Harmony Ecosystem",
+"Ethereum Ecosystem",
+"Animoca Brands Portfolio",
+"Alleged SEC Securities",
+"Binance Launchpad",
+"Ronin Ecosystem",
+"Card Games",
+"Breeding",
+"Paradigm Portfolio",
+"Gaming Governance Token",
+"Gaming Utility Token",
+"Andreessen Horowitz (a16z) Portfolio",
+"Energi Ecosystem",
+"YZi Labs (Prev. Binance Labs) Portfolio",
+"Consensys Portfolio",
+"Coinbase 50 Index"
+],
+"exchanges":[
+"apeswap_bsc",
+"azbit",
+"babyswap",
+"biconomy",
+"bigone",
+"binance",
+"bingx",
+"biswap",
+"bitazza",
+"bitbaby-exchange",
+"bitcastle",
+"bitdelta",
+"bitget",
+"bitkan",
+"bitlo",
+"bitrue",
+"bittime",
+"bitunix",
+"bitvavo",
+"blofin_spot",
+"btcc",
+"btcturk",
+"btse",
+"bybit_spot",
+"bydfi",
+"byte-exchange",
+"cex",
+"coinw",
+"cryptal",
+"crypto_com",
+"digifinex",
+"fameex",
+"gate",
+"gdax",
+"grovex",
+"hibt",
+"hotcoin_global",
+"huobi",
+"icrypex",
+"kanga",
+"katana",
+"katana-v3",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"niza-global",
+"okex",
+"orangex",
+"ourbit",
+"pancakeswap_new",
+"paribu",
+"pionex",
+"pointpay",
+"toko_crypto",
+"toobit",
+"uniswap_v3",
+"upbit",
+"upbit_indonesia",
+"webot",
+"weex",
+"whitebit",
+"xbo_com",
+"xt",
+"young-platform"
+],
+"fetched":1797984292,
+"github":[
+"https://github.com/axieinfinity"
+],
+"homepage":"https://axieinfinity.com/",
+"id":"axie-infinity",
+"n_tickers":100,
+"name":"Axie Infinity",
+"platforms":{
+"binance-smart-chain":"0x715d400f88c167884bbcc41c5fea407ed4d2f8a0",
+"energi":"0x7cd3d51bee45434dd80822c5d58b999333b69ffb",
+"ethereum":"0xbb0e17ef65f82ab018d8edd776e8dd940327b28b",
+"harmony-shard-0":"0x14a7b318fed66ffdcc80c1517c172c13852865de",
+"ronin":"0x97a9107c1793bc407d6f527b77e7fff4d812bece"
+},
+"symbol":"AXS",
+"twitter":"axieinfinity"
+},
+"aztec":{
+"about":"Aztec is the leading privacy-first Layer 2 on Ethereum, empowering developers to build applications that protect user privacy.",
+"categories":[
+"Smart Contract Platform",
+"Ethereum Ecosystem",
+"Layer 2 (L2)",
+"Hyperliquid Ecosystem",
+"Privacy Blockchain",
+"HyperEVM Ecosystem",
+"CoinList Launchpad"
+],
+"exchanges":[
+"bitkub",
+"bitunix",
+"blofin_spot",
+"bybit_spot",
+"cex",
+"coinstore",
+"gate",
+"gdax",
+"grovex",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"mxc",
+"ourbit",
+"toobit",
+"uniswap-v4-ethereum",
+"uniswap_v3",
+"webot",
+"xbo_com",
+"xt"
+],
+"fetched":1797984297,
+"github":[],
+"homepage":"https://aztec.network/",
+"id":"aztec",
+"n_tickers":34,
+"name":"Aztec",
+"platforms":{
+"ethereum":"0xa27ec0006e59f245217ff08cd52a7e8b169e62d2",
+"hyperevm":"0x5515b8079793caa680df5391a6ef4c73911a3920",
+"hyperliquid":"0x32b15e526a6136d7215cbbbfa924afc7"
+},
+"symbol":"AZTEC",
+"twitter":"aztecnetwork"
+},
+"babylon":{
+"about":"",
+"categories":[
+"Decentralized Finance (DeFi)",
+"LSDFi",
+"Paradigm Portfolio",
+"YZi Labs (Prev. Binance Labs) Portfolio",
+"Galaxy Digital Portfolio",
+"OKX Ventures Portfolio",
+"Liquid Staking",
+"Binance HODLer Airdrops",
+"BTCfi Protocol",
+"Polychain Capital Portfolio"
+],
+"exchanges":[
+"binance",
+"bingx",
+"bitget",
+"bitrue",
+"bittime",
+"bitunix",
+"bitvavo",
+"bybit_spot",
+"coinone",
+"coinw",
+"digifinex",
+"gate",
+"hibt",
+"huobi",
+"kanga",
+"kcex",
+"kraken",
+"lbank",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"toko_crypto",
+"toobit",
+"upbit",
+"weex",
+"whitebit"
+],
+"fetched":1797984214,
+"github":[
+"https://github.com/babylonlabs-io/"
+],
+"homepage":"https://babylon.foundation/",
+"id":"babylon",
+"n_tickers":38,
+"name":"Babylon",
+"platforms":{},
+"symbol":"BABY",
+"twitter":""
 },
 "banana-gun":{
 "about":"Banana Gun is a crypto trading ecosystem built around three products: our unified Telegram bot with the fastest execution across 7 chains (ETH, SOL, BNB, BASE, MEGAETH, ROBINHOOD, STABLE), Banana Pro, our web trading ter.",
@@ -1058,6 +1614,63 @@
 },
 "symbol":"BRETT",
 "twitter":"BasedBrett"
+},
+"berachain-bera":{
+"about":"The gas token of Berachain.",
+"categories":[
+"Smart Contract Platform",
+"Decentralized Finance (DeFi)",
+"Layer 1 (L1)",
+"Berachain Ecosystem",
+"Binance HODLer Airdrops",
+"Outlier Ventures Portfolio",
+"Polychain Capital Portfolio"
+],
+"exchanges":[
+"aivora-exchange",
+"biconomy",
+"binance",
+"bingx",
+"bitget",
+"bitkan",
+"bitrue",
+"bitunix",
+"blofin_spot",
+"bybit_spot",
+"cex",
+"coinw",
+"gate",
+"gdax",
+"grovex",
+"hibt",
+"hotcoin_global",
+"huobi",
+"kcex",
+"koinbazar",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"okcoin-japan",
+"okex",
+"orangex",
+"ourbit",
+"paribu",
+"toobit",
+"weex",
+"whitebit",
+"xt"
+],
+"fetched":1797984209,
+"github":[],
+"homepage":"https://berachain.com/",
+"id":"berachain-bera",
+"n_tickers":55,
+"name":"Berachain",
+"platforms":{},
+"symbol":"BERA",
+"twitter":"berachain"
 },
 "big-time":{
 "about":"Big Time is a free-to-play, multiplayer action RPG game that combines fast-action combat and an adventure through time and space.",
@@ -1901,6 +2514,48 @@
 "symbol":"BOME",
 "twitter":"Darkfarms1"
 },
+"canton-network":{
+"about":"Canton Coin (CC), the network\u2019s native utility token, was designed to reward real network usage over speculation.",
+"categories":[
+"Smart Contract Platform",
+"BNB Chain Ecosystem",
+"Solana Ecosystem",
+"Layer 1 (L1)",
+"Privacy Blockchain",
+"HyperEVM Ecosystem"
+],
+"exchanges":[
+"bitget",
+"bitstamp",
+"bybit_spot",
+"bydfi",
+"coinw",
+"crypto_com",
+"cryptology",
+"gate",
+"hashkey",
+"kraken",
+"mxc",
+"okex",
+"pancakeswap-v3-bsc",
+"raydium-clmm",
+"temple-digital-group",
+"xt"
+],
+"fetched":1797984276,
+"github":[],
+"homepage":"https://www.canton.network/",
+"id":"canton-network",
+"n_tickers":34,
+"name":"Canton",
+"platforms":{
+"binance-smart-chain":"0x7d73496d792fa2c8144788e88217fa4e9a7e18ea",
+"hyperevm":"0x7d73496d792fa2c8144788e88217fa4e9a7e18ea",
+"solana":"9fQdbtgJDvBXAX9QefbsSXBiEzMsv79ve4Lj7cbJeh2M"
+},
+"symbol":"CC",
+"twitter":"cantonnetwork"
+},
 "cardano":{
 "about":"Cardano is a blockchain platform built on academic research that enables smart contracts and decentralized applications while using significantly less energy than traditional cryptocurrencies like Bitcoin.",
 "categories":[
@@ -2684,6 +3339,76 @@
 "symbol":"CFX",
 "twitter":"Conflux_Network"
 },
+"connect-token-wct":{
+"about":"The WalletConnect Network is the onchain UX ecosystem.",
+"categories":[
+"Binance Launchpool",
+"Solana Ecosystem",
+"Wallets",
+"Ethereum Ecosystem",
+"Optimism Ecosystem",
+"Base Ecosystem",
+"CoinList Launchpad",
+"Base Native"
+],
+"exchanges":[
+"aerodrome-slipstream",
+"biconomy",
+"binance",
+"bingx",
+"bitget",
+"bitkan",
+"bittime",
+"bitunix",
+"bitvavo",
+"bitvenus_spot",
+"blofin_spot",
+"btcc",
+"btcturk",
+"bybit_spot",
+"coinup",
+"coinw",
+"deepcoin",
+"digifinex",
+"fameex",
+"gate",
+"gemini",
+"indodax",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"raydium-clmm",
+"toobit",
+"uniswap_v3",
+"uniswap_v3_optimism",
+"webot",
+"weex",
+"whitebit",
+"zoomex"
+],
+"fetched":1797984238,
+"github":[
+"https://github.com/WalletConnect"
+],
+"homepage":"https://walletconnect.network",
+"id":"connect-token-wct",
+"n_tickers":54,
+"name":"WalletConnect Token",
+"platforms":{
+"base":"0xef4461891dfb3ac8572ccf7c794664a8dd927945",
+"ethereum":"0xef4461891dfb3ac8572ccf7c794664a8dd927945",
+"optimistic-ethereum":"0xef4461891dfb3ac8572ccf7c794664a8dd927945",
+"solana":"WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY"
+},
+"symbol":"WCT",
+"twitter":"WalletConnect"
+},
 "constitutiondao":{
 "about":"",
 "categories":[
@@ -2976,6 +3701,134 @@
 },
 "symbol":"CRV",
 "twitter":"curvefinance"
+},
+"dash":{
+"about":"Dash (DASH) is digital cash designed to offer financial freedom to everyone.",
+"categories":[
+"Smart Contract Platform",
+"Masternodes",
+"Payment Solutions",
+"Alleged SEC Securities",
+"Proof of Stake (PoS)",
+"Proof of Work (PoW)",
+"Made in USA",
+"Privacy"
+],
+"exchanges":[
+"azbit",
+"biconomy",
+"bigone",
+"binance",
+"binance_us",
+"bitdelta",
+"bitfinex",
+"bitkan",
+"bitrue",
+"bittime",
+"blofin_spot",
+"btcturk",
+"btse",
+"byte-exchange",
+"catex",
+"cex",
+"coinstore",
+"coinup",
+"coinw",
+"digifinex",
+"gate",
+"gdax",
+"hibt",
+"huobi",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"nonkyc_io",
+"okex",
+"phemex",
+"pionex",
+"poloniex",
+"toobit",
+"webot",
+"weex",
+"whitebit",
+"xt"
+],
+"fetched":1797984295,
+"github":[
+"https://github.com/dashpay/tenderdash",
+"https://github.com/dashpay/dash",
+"https://github.com/dashpay/platform"
+],
+"homepage":"https://www.dash.org",
+"id":"dash",
+"n_tickers":65,
+"name":"Dash",
+"platforms":{},
+"symbol":"DASH",
+"twitter":"dashpay"
+},
+"derive":{
+"about":"Derive is a decentralized protocol that creates programmable onchain options, perpetuals, and structured products.",
+"categories":[
+"Smart Contract Platform",
+"Decentralized Finance (DeFi)",
+"Derivatives",
+"Options",
+"Perpetuals",
+"Arbitrum Ecosystem",
+"Ethereum Ecosystem",
+"Optimism Ecosystem",
+"Layer 2 (L2)",
+"Base Ecosystem",
+"Hyperliquid Ecosystem",
+"DeFAI",
+"HyperEVM Ecosystem",
+"Base Native"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aero-volatile-base",
+"aerodrome-base",
+"aerodrome-slipstream",
+"aerodrome-slipstream-3",
+"bingx",
+"bithumb",
+"bitvavo",
+"blofin_spot",
+"gate",
+"gdax",
+"hyperliquid-spot",
+"kcex",
+"kraken",
+"lbank",
+"mxc",
+"nest",
+"orangex",
+"toobit",
+"uniswap-v4-base",
+"uniswap-v4-ethereum",
+"weex"
+],
+"fetched":1797984310,
+"github":[
+"https://github.com/derivexyz"
+],
+"homepage":"https://derive.xyz/",
+"id":"derive",
+"n_tickers":31,
+"name":"Derive",
+"platforms":{
+"arbitrum-one":"0x77b7787a09818502305c95d68a2571f090abb135",
+"base":"0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
+"ethereum":"0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be",
+"hyperevm":"0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b",
+"hyperliquid":"0x0896dbb30344c65b8727f41c3fe9ef62",
+"optimistic-ethereum":"0x33800de7e817a70a694f31476313a7c572bba100"
+},
+"symbol":"DRV",
+"twitter":"derivexyz"
 },
 "dogecoin":{
 "about":"Dogecoin is an open-source digital currency based on the \"Doge\" meme that functions as a peer-to-peer medium for fast payments and digital tipping.",
@@ -3955,6 +4808,39 @@
 "symbol":"ENS",
 "twitter":"ensdomains"
 },
+"extended-2":{
+"about":"Extended is a perpetuals DEX built by an ex-Revolut team, offering trading across 300+ markets including crypto, equities, FX, commodities, and indices, with up to 100x leverage, zero maker fees, and 0.025% taker fees (0.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"Perpetuals",
+"Arbitrum Ecosystem",
+"Ethereum Ecosystem",
+"Arc Ecosystem"
+],
+"exchanges":[
+"bitvavo",
+"gate",
+"kraken",
+"lbank",
+"mxc",
+"uniswap-v4-arbitrum",
+"uniswap-v4-arc",
+"uniswap-v4-ethereum"
+],
+"fetched":1797984302,
+"github":[],
+"homepage":"https://extended.exchange/",
+"id":"extended-2",
+"n_tickers":18,
+"name":"Extended",
+"platforms":{
+"arbitrum-one":"0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+"arc":"0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+"ethereum":"0x10dedcbc9601aec2a941edbb4d13fca7fc820f38"
+},
+"symbol":"XTEN",
+"twitter":"extendedapp"
+},
 "fartcoin":{
 "about":"Fartcoin is a meme-driven cryptocurrency where users can submit their best fart jokes or memes to earn initial tokens.",
 "categories":[
@@ -4330,6 +5216,39 @@
 "symbol":"FLOKI",
 "twitter":"floki"
 },
+"fogo":{
+"about":"Fogo is a next-generation Layer 1 blockchain designed to deliver the best on-chain trading experience ever.",
+"categories":[
+"Smart Contract Platform",
+"Decentralized Finance (DeFi)",
+"Layer 1 (L1)",
+"Binance Alpha Spotlight"
+],
+"exchanges":[
+"binance",
+"bingx",
+"bybit_spot",
+"coinw",
+"crypto_com",
+"digifinex",
+"gate",
+"hibt",
+"kucoin",
+"mxc",
+"okex"
+],
+"fetched":1797984285,
+"github":[
+"https://github.com/fogo-foundation"
+],
+"homepage":"https://www.fogo.io/",
+"id":"fogo",
+"n_tickers":16,
+"name":"Fogo",
+"platforms":{},
+"symbol":"FOGO",
+"twitter":"Fogo"
+},
 "gala":{
 "about":"GALA is designed to power the Gala Games ecosystem to support gaming re-imagined to benefit creators and players, alike..",
 "categories":[
@@ -4637,6 +5556,48 @@
 "symbol":"GRASS",
 "twitter":"grass"
 },
+"griffain":{
+"about":"Griffain is a blockchain-based platform designed to operate within the Solana ecosystem.",
+"categories":[
+"Artificial Intelligence (AI)",
+"Solana Ecosystem",
+"Meme",
+"AI Meme",
+"Pump.fun Ecosystem",
+"AI Agent Launchpad",
+"Binance Alpha Spotlight",
+"DeFAI"
+],
+"exchanges":[
+"bitlo",
+"bitrue",
+"bitunix",
+"cex",
+"digifinex",
+"gate",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"meteora",
+"mxc",
+"orca",
+"raydium2",
+"toobit",
+"xt"
+],
+"fetched":1797984207,
+"github":[],
+"homepage":"https://griffain.com/",
+"id":"griffain",
+"n_tickers":20,
+"name":"GRIFFAIN",
+"platforms":{
+"solana":"KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP"
+},
+"symbol":"GRIFFAIN",
+"twitter":"griffaindotcom"
+},
 "hamster-kombat":{
 "about":"Hamster Kombat is a crypto exchange CEO simulator game built on Telegram with 300 million players.",
 "categories":[
@@ -4890,6 +5851,112 @@
 "platforms":{},
 "symbol":"HBAR",
 "twitter":"hedera"
+},
+"hemi":{
+"about":"The Hemi Network represents a different way of thinking about Layer-2 scaling, by approaching Bitcoin and Ethereum as components of a supernetwork.",
+"categories":[
+"Smart Contract Platform",
+"BNB Chain Ecosystem",
+"Ethereum Ecosystem",
+"Modular Blockchain",
+"Binance HODLer Airdrops",
+"BTCfi Protocol",
+"Binance Wallet IDO",
+"Hemi Ecosystem"
+],
+"exchanges":[
+"biconomy",
+"binance",
+"bitkan",
+"curve_ethereum",
+"gate",
+"kcex",
+"lbank",
+"mxc",
+"ourbit",
+"sushiswap-v3-hemi",
+"toobit",
+"uniswap_v3"
+],
+"fetched":1797984268,
+"github":[
+"https://github.com/hemilabs"
+],
+"homepage":"https://hemi.xyz/",
+"id":"hemi",
+"n_tickers":24,
+"name":"Hemi",
+"platforms":{
+"binance-smart-chain":"0x5ffd0eadc186af9512542d0d5e5eafc65d5afc5b",
+"ethereum":"0xeb964a1a6fab73b8c72a0d15c7337fa4804f484d",
+"hemi":"0x99e3de3817f6081b2568208337ef83295b7f591d"
+},
+"symbol":"HEMI",
+"twitter":"hemi_xyz"
+},
+"hyperlane":{
+"about":"Hyperlane is an open-source, permissionless framework for blockchain interoperability.",
+"categories":[
+"Infrastructure",
+"BNB Chain Ecosystem",
+"Arbitrum Ecosystem",
+"Ethereum Ecosystem",
+"Optimism Ecosystem",
+"Interoperability",
+"Base Ecosystem",
+"Cross-chain Communication",
+"Binance HODLer Airdrops",
+"Binance Wallet IDO",
+"Base Native"
+],
+"exchanges":[
+"biconomy",
+"binance",
+"bitbaby-exchange",
+"bitget",
+"bitkan",
+"bitrue",
+"bittime",
+"bitunix",
+"blofin_spot",
+"btcc",
+"bybit_spot",
+"bydfi",
+"cex",
+"coinone",
+"gate",
+"gdax",
+"grovex",
+"hibt",
+"kcex",
+"lbank",
+"mudrex",
+"mxc",
+"orangex",
+"ourbit",
+"toko_crypto",
+"toobit",
+"upbit",
+"webot",
+"whitebit"
+],
+"fetched":1797984240,
+"github":[
+"https://github.com/hyperlane-xyz"
+],
+"homepage":"https://hyperlane.xyz/",
+"id":"hyperlane",
+"n_tickers":44,
+"name":"Hyperlane",
+"platforms":{
+"arbitrum-one":"0xc9d23ed2adb0f551369946bd377f8644ce1ca5c4",
+"base":"0xc9d23ed2adb0f551369946bd377f8644ce1ca5c4",
+"binance-smart-chain":"0xc9d23ed2adb0f551369946bd377f8644ce1ca5c4",
+"ethereum":"0x93a2db22b7c736b341c32ff666307f4a9ed910f5",
+"optimistic-ethereum":"0x9923db8d7fbacc2e69e87fad19b886c81cd74979"
+},
+"symbol":"HYPER",
+"twitter":"hyperlane"
 },
 "hyperliquid":{
 "about":"Hyperliquid is a layer one (L1) blockchain best known for perpetual futures and spot trading.",
@@ -5184,6 +6251,100 @@
 },
 "symbol":"INJ",
 "twitter":"injective"
+},
+"internet-computer":{
+"about":"Sovereign frontier cloud for AI that builds  AI agents are starting to build and operate real software.",
+"categories":[
+"Artificial Intelligence (AI)",
+"Infrastructure",
+"Smart Contract Platform",
+"Layer 1 (L1)",
+"Ethereum Ecosystem",
+"Internet Computer Ecosystem",
+"Base Ecosystem",
+"Alleged SEC Securities",
+"Multicoin Capital Portfolio",
+"Layer 0 (L0)",
+"Andreessen Horowitz (a16z) Portfolio",
+"GMCI Layer 1 Index",
+"GMCI 30 Index",
+"Blockchain Capital Portfolio",
+"GMCI Index",
+"Polychain Capital Portfolio",
+"Coinbase 50 Index",
+"Governance",
+"Base Native"
+],
+"exchanges":[
+"biconomy",
+"bigone",
+"binance",
+"binance_us",
+"bingx",
+"bit2me",
+"bitget",
+"bitkan",
+"bitkub",
+"bitlo",
+"bitrue",
+"bitstamp",
+"bittime",
+"bitunix",
+"bitvavo",
+"blofin_spot",
+"btcc",
+"bybit_spot",
+"bydfi",
+"cex",
+"coinw",
+"crypto_com",
+"deepcoin",
+"digifinex",
+"gate",
+"gdax",
+"grovex",
+"hibt",
+"hotcoin_global",
+"huobi",
+"indodax",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"okex",
+"ourbit",
+"paribu",
+"phemex",
+"pionex",
+"poloniex",
+"tapbit",
+"toko_crypto",
+"toobit",
+"uniswap_v3",
+"upbit",
+"weex",
+"whitebit",
+"xbo_com",
+"xt"
+],
+"fetched":1797984278,
+"github":[
+"https://github.com/dfinity/ic"
+],
+"homepage":"https://internetcomputer.org/",
+"id":"internet-computer",
+"n_tickers":99,
+"name":"Internet Computer",
+"platforms":{
+"base":"0x00f3c42833c3170159af4e92dbb451fb3f708917",
+"ethereum":"0x00f3c42833c3170159af4e92dbb451fb3f708917",
+"internet-computer":"ryjl3-tyaaa-aaaaa-aaaba-cai"
+},
+"symbol":"ICP",
+"twitter":"dfinity"
 },
 "io":{
 "about":"io.net the world\u2019s largest decentralized computing network that allows machine learning engineers to access scalable distributed clusters at a small fraction of the cost of comparable centralized services..",
@@ -5907,6 +7068,69 @@
 "symbol":"LDO",
 "twitter":"lidofinance"
 },
+"lighter":{
+"about":"Lighter is a decentralized trading platform built for unmatched security and scale.",
+"categories":[
+"Decentralized Exchange (DEX)",
+"Decentralized Finance (DeFi)",
+"Derivatives",
+"Perpetuals",
+"Ethereum Ecosystem",
+"Made in USA",
+"Robinhood Ecosystem"
+],
+"exchanges":[
+"biconomy",
+"bigone",
+"bingx",
+"bitdelta",
+"bitget",
+"bitkan",
+"bitkub",
+"bitlo",
+"bitstamp",
+"bitunix",
+"blofin_spot",
+"btcturk",
+"bybit_spot",
+"cex",
+"coinw",
+"digifinex",
+"fameex",
+"gate",
+"gdax",
+"hotcoin_global",
+"huobi",
+"kanga",
+"kcex",
+"kraken",
+"lbank",
+"lighter-spot",
+"metric-ethereum",
+"mxc",
+"o2",
+"okex",
+"paribu",
+"uniswap-v4-ethereum",
+"uniswap-v4-robinhood",
+"uniswap_v3",
+"xt"
+],
+"fetched":1797984288,
+"github":[
+"https://github.com/elliottech"
+],
+"homepage":"https://lighter.xyz/",
+"id":"lighter",
+"n_tickers":58,
+"name":"Lighter",
+"platforms":{
+"ethereum":"0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+"robinhood":"0xeeca2e7dc194a320d349122d88259bb9595a4cb0"
+},
+"symbol":"LIT",
+"twitter":"Lighter_xyz"
+},
 "linea":{
 "about":"Linea is the Layer 2 built from first principles to strengthen Ethereum and the entire ETH economy.",
 "categories":[
@@ -6236,6 +7460,94 @@
 "symbol":"MNT",
 "twitter":"Mantle_Official"
 },
+"megaeth":{
+"about":"MegaETH is the first real-time blockchain, where crypto applications leverage extreme performance to reach their full potential.",
+"categories":[
+"Smart Contract Platform",
+"Layer 2 (L2)",
+"MegaETH Ecosystem"
+],
+"exchanges":[
+"binance",
+"bingx",
+"bitget",
+"bithumb",
+"bitstamp",
+"bybit_spot",
+"coinw",
+"crypto_com",
+"gate",
+"gdax",
+"hotcoin_global",
+"huobi",
+"kraken",
+"kucoin",
+"mxc",
+"okex",
+"ourbit",
+"paribu",
+"upbit"
+],
+"fetched":1797984273,
+"github":[
+"https://github.com/megaeth-labs"
+],
+"homepage":"https://megaeth.com/",
+"id":"megaeth",
+"n_tickers":31,
+"name":"MegaETH",
+"platforms":{
+"megaeth":"0x28b7e77f82b25b95953825f1e3ea0e36c1c29861"
+},
+"symbol":"MEGA",
+"twitter":"megaeth"
+},
+"melania-meme":{
+"about":"Melania memes are digital collectibles intended to function as an expression of support for and engagement with the values embodied by the symbol MELANIA.",
+"categories":[
+"Solana Ecosystem",
+"Meme",
+"Solana Meme",
+"PolitiFi",
+"Made in USA",
+"Trump-Affiliated"
+],
+"exchanges":[
+"bit2me",
+"bitdelta",
+"bitlo",
+"bitunix",
+"blofin_spot",
+"btcturk",
+"cex",
+"coinw",
+"gate",
+"huobi",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"meteora",
+"mxc",
+"orca",
+"ourbit",
+"raydium-clmm",
+"raydium2",
+"toobit",
+"xt"
+],
+"fetched":1797984226,
+"github":[],
+"homepage":"https://melaniameme.com/",
+"id":"melania-meme",
+"n_tickers":31,
+"name":"Melania Meme",
+"platforms":{
+"solana":"FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P"
+},
+"symbol":"MELANIA",
+"twitter":"MELANIATRUMP"
+},
 "memecoin-2":{
 "about":"",
 "categories":[
@@ -6528,6 +7840,42 @@
 "symbol":"MON",
 "twitter":"monad"
 },
+"monero":{
+"about":"",
+"categories":[
+"Smart Contract Platform",
+"Privacy Coins",
+"Layer 1 (L1)",
+"Proof of Work (PoW)",
+"Galaxy Digital Portfolio",
+"Privacy"
+],
+"exchanges":[
+"bigone",
+"bitcoin_com",
+"bitfinex",
+"bitkan",
+"hitbtc",
+"huobi",
+"kraken",
+"nonkyc_io",
+"poloniex",
+"whitebit"
+],
+"fetched":1797984290,
+"github":[
+"https://github.com/monero-project/monero",
+"https://github.com/monero-project/monero-gui",
+"https://github.com/monero-project/kastelo"
+],
+"homepage":"https://www.getmonero.org/",
+"id":"monero",
+"n_tickers":31,
+"name":"Monero",
+"platforms":{},
+"symbol":"XMR",
+"twitter":"monero"
+},
 "moo-deng":{
 "about":"",
 "categories":[
@@ -6586,6 +7934,97 @@
 },
 "symbol":"MOODENG",
 "twitter":"MooDengSOL"
+},
+"morpho":{
+"about":"Morpho is an open, efficient, and resilient platform that allows anyone to earn yield and borrow assets.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"Lending/Borrowing Protocols",
+"Arbitrum Ecosystem",
+"Ethereum Ecosystem",
+"Base Ecosystem",
+"Coinbase Ventures Portfolio",
+"Pantera Capital Portfolio",
+"Morpho Ecosystem",
+"Binance Alpha Spotlight",
+"Katana Ecosystem",
+"Base Native"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aero-volatile-base",
+"aerodrome-base",
+"aerodrome-slipstream",
+"biconomy",
+"binance",
+"bingx",
+"bit2me",
+"bitazza",
+"bitcastle",
+"bitdelta",
+"bitget",
+"bitkan",
+"bitkub",
+"bitrue",
+"bitstamp",
+"bittime",
+"bitunix",
+"bitvavo",
+"bitvenus_spot",
+"blofin_spot",
+"btcturk",
+"bybit_spot",
+"bydfi",
+"byte-exchange",
+"cex",
+"coinw",
+"crypto_com",
+"gate",
+"gdax",
+"hibt",
+"hotcoin_global",
+"huobi",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"metric-ethereum",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"paribu",
+"phemex",
+"quickswap-v4-base",
+"sushiswap-v3-katana",
+"toobit",
+"uniswap-v3-base",
+"uniswap-v4-base",
+"uniswap-v4-ethereum",
+"uniswap_v3",
+"upbit",
+"weex",
+"whitebit",
+"xbo_com",
+"xt"
+],
+"fetched":1797984224,
+"github":[
+"https://github.com/morpho-org"
+],
+"homepage":"https://morpho.org/",
+"id":"morpho",
+"n_tickers":83,
+"name":"Morpho",
+"platforms":{
+"arbitrum-one":"0x40bd670a58238e6e230c430bbb5ce6ec0d40df48",
+"base":"0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842",
+"ethereum":"0x58d97b57bb95320f9a05dc918aef65434969c2b2",
+"katana":"0x1e5efca3d0db2c6d5c67a4491845c43253eb9e4e"
+},
+"symbol":"MORPHO",
+"twitter":"Morpho"
 },
 "movement":{
 "about":"Movement Network is a secure and scalable blockchain designed to make Move programming accessible to developers everywhere.",
@@ -6926,6 +8365,96 @@
 "platforms":{},
 "symbol":"NEO",
 "twitter":"NEO_Blockchain"
+},
+"nexpace":{
+"about":"",
+"categories":[
+"Smart Contract Platform",
+"Gaming (GameFi)",
+"NFT",
+"Layer 1 (L1)",
+"Avalanche L1",
+"Binance HODLer Airdrops"
+],
+"exchanges":[
+"biconomy",
+"bigone",
+"binance",
+"bingx",
+"bitget",
+"bitkan",
+"bitrue",
+"bitunix",
+"bybit_spot",
+"coinup",
+"coinw",
+"gate",
+"grovex",
+"kanga",
+"mudrex",
+"mxc",
+"orangex",
+"ourbit",
+"toobit",
+"weex",
+"whitebit",
+"xt"
+],
+"fetched":1797984246,
+"github":[
+"https://github.com/NEXPACE-Limited"
+],
+"homepage":"https://msu.io/",
+"id":"nexpace",
+"n_tickers":31,
+"name":"Nexpace",
+"platforms":{},
+"symbol":"NXPC",
+"twitter":"nexpace_hq"
+},
+"nillion":{
+"about":"Nillion is a decentralized network for Encrypted Markets.",
+"categories":[
+"Artificial Intelligence (AI)",
+"Infrastructure",
+"Binance Launchpool",
+"Ethereum Ecosystem",
+"CoinList Launchpad",
+"Privacy Infrastructure",
+"Privacy"
+],
+"exchanges":[
+"binance",
+"bingx",
+"bitget",
+"bitkan",
+"bitvavo",
+"btcturk",
+"gate",
+"huobi",
+"kcex",
+"kraken",
+"lbank",
+"mxc",
+"uniswap-v4-ethereum",
+"upbit",
+"weex",
+"whitebit",
+"xt"
+],
+"fetched":1797984211,
+"github":[
+"https://github.com/NillionNetwork"
+],
+"homepage":"https://nillion.com/",
+"id":"nillion",
+"n_tickers":27,
+"name":"Nillion",
+"platforms":{
+"ethereum":"0x7cf9a80db3b29ee8efe3710aadb7b95270572d47"
+},
+"symbol":"NIL",
+"twitter":"nillion"
 },
 "notcoin":{
 "about":"Notcoin ($NOT) is as a community-driven token aimed at onboarding users into the Web3 ecosystem through a tap-to-earn game..",
@@ -7515,6 +9044,96 @@
 },
 "symbol":"CAKE",
 "twitter":"pancakeswap"
+},
+"pax-gold":{
+"about":"PAX Gold (PAXG) is an asset-backed token where one token should represent one fine troy ounce of a London Good Delivery gold bar, stored in professional vault facilities.",
+"categories":[
+"Tokenized Assets",
+"Tokenized Gold",
+"Solana Ecosystem",
+"Ethereum Ecosystem",
+"Real World Assets (RWA)",
+"Base Ecosystem",
+"Tokenized Commodities",
+"Paxos Ecosystem"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aero-slipstream-ethereum",
+"azbit",
+"biconomy",
+"binance",
+"bingx",
+"bitazza",
+"bitbaby-exchange",
+"bitget",
+"bitrue",
+"bitso",
+"bitstamp",
+"bittime",
+"bitunix",
+"btcc",
+"btcturk",
+"byte-exchange",
+"changenow",
+"coinstore",
+"coinup",
+"coinw",
+"crypto_com",
+"cryptology",
+"curve_ethereum",
+"deribit_spot",
+"digifinex",
+"fluid",
+"gate",
+"gdax",
+"gemini",
+"grovex",
+"hibt",
+"hotcoin_global",
+"hydradx",
+"indodax",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"manifest",
+"metric-ethereum",
+"mxc",
+"niza-global",
+"nonkyc_io",
+"okex",
+"orca",
+"ourbit",
+"pancakeswap-v3-base",
+"phemex",
+"pionex",
+"tokpie",
+"toobit",
+"uniswap-v4-ethereum",
+"uniswap_v2",
+"uniswap_v3",
+"webot",
+"whitebit",
+"xt",
+"zerofi"
+],
+"fetched":1797984235,
+"github":[
+"https://github.com/paxosglobal/paxos-gold-contract"
+],
+"homepage":"https://www.paxg.com/",
+"id":"pax-gold",
+"n_tickers":100,
+"name":"PAX Gold",
+"platforms":{
+"base":"0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+"ethereum":"0x45804880de22913dafe09f4980848ece6ecbaf78",
+"solana":"5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW"
+},
+"symbol":"PAXG",
+"twitter":"Paxos"
 },
 "pendle":{
 "about":"Pendle is a protocol that enables the tokenization and trading of future yield.",
@@ -8246,6 +9865,95 @@
 "symbol":"PENGU",
 "twitter":"pudgypenguins"
 },
+"pump-fun":{
+"about":"",
+"categories":[
+"Decentralized Exchange (DEX)",
+"Exchange-based Tokens",
+"SocialFi",
+"Decentralized Finance (DeFi)",
+"Automated Market Maker (AMM)",
+"Solana Ecosystem",
+"Launchpad",
+"CoinList Launchpad"
+],
+"exchanges":[
+"azbit",
+"backpack_exchange",
+"biconomy",
+"bigone",
+"binance",
+"binance_us",
+"bingx",
+"bit2me",
+"bitcastle",
+"bitget",
+"bitkub",
+"bitlo",
+"bitrue",
+"bittime",
+"bitvavo",
+"btcturk",
+"btse",
+"bybit-eu",
+"bybit_spot",
+"bydfi",
+"byreal",
+"byte-exchange",
+"coinstore",
+"cointr",
+"coinup",
+"coinw",
+"crypto_com",
+"digifinex",
+"gate",
+"gdax",
+"gemini",
+"grovex",
+"hadron",
+"humidifi",
+"hyperliquid-spot",
+"icrypex",
+"indodax",
+"kanga",
+"kcex",
+"koinbazar",
+"kraken",
+"kucoin",
+"lbank",
+"levex",
+"meteora",
+"mxc",
+"okex",
+"orangex",
+"orca",
+"pancakeswap-v3-solana",
+"paribu",
+"pointpay",
+"pumpswap",
+"raydium-clmm",
+"toko_crypto",
+"webot",
+"whitebit",
+"xbo_com",
+"xt",
+"zerofi",
+"zoomex"
+],
+"fetched":1797984254,
+"github":[
+"https://github.com/pump-fun"
+],
+"homepage":"https://pump.fun/board",
+"id":"pump-fun",
+"n_tickers":100,
+"name":"Pump.fun",
+"platforms":{
+"solana":"pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+},
+"symbol":"PUMP",
+"twitter":"pumpdotfun"
+},
 "purr-2":{
 "about":"$PURR is the first spot launch on the Hyperliquid L1.",
 "categories":[
@@ -8610,6 +10318,58 @@
 "symbol":"RSR",
 "twitter":"reserveprotocol"
 },
+"resolv":{
+"about":"",
+"categories":[
+"Decentralized Finance (DeFi)",
+"BNB Chain Ecosystem",
+"Ethereum Ecosystem",
+"Coinbase Ventures Portfolio",
+"Stablecoin Issuer",
+"Delphi Ventures Portfolio",
+"Binance HODLer Airdrops"
+],
+"exchanges":[
+"biconomy",
+"bigone",
+"binance",
+"bitget",
+"bitkan",
+"bitkub",
+"bitunix",
+"blofin_spot",
+"btcc",
+"bybit-eu",
+"bybit_spot",
+"cex",
+"coinw",
+"digifinex",
+"gate",
+"hibt",
+"kcex",
+"lbank",
+"mudrex",
+"mxc",
+"okex",
+"ourbit",
+"toko_crypto",
+"toobit",
+"weex",
+"xt"
+],
+"fetched":1797984251,
+"github":[],
+"homepage":"https://resolv.xyz/",
+"id":"resolv",
+"n_tickers":36,
+"name":"Resolv",
+"platforms":{
+"binance-smart-chain":"0xda6cef7f667d992a60eb823ab215493aa0c6b360",
+"ethereum":"0x259338656198ec7a76c729514d3cb45dfbf768a1"
+},
+"symbol":"RESOLV",
+"twitter":"ResolvLabs"
+},
 "ripple":{
 "about":"XRP is a decentralized digital asset and the native token of the XRP Ledger, a Layer 1 blockchain designed for high-performance global payments.",
 "categories":[
@@ -8755,6 +10515,44 @@
 },
 "symbol":"SAGA",
 "twitter":"Sagaxyz__"
+},
+"seda-2":{
+"about":"SEDA is a standard for modular data transport and querying.",
+"categories":[
+"Smart Contract Platform",
+"Oracle",
+"Ethereum Ecosystem",
+"Base Ecosystem",
+"Modular Blockchain",
+"Osmosis Ecosystem",
+"Hyperliquid Ecosystem",
+"HyperEVM Ecosystem",
+"Base Native"
+],
+"exchanges":[
+"aerodrome-slipstream",
+"digifinex",
+"hyperliquid-spot",
+"mxc",
+"ultrasolid-v3"
+],
+"fetched":1797984306,
+"github":[
+"https://github.com/sedaprotocol"
+],
+"homepage":"https://www.seda.xyz/",
+"id":"seda-2",
+"n_tickers":5,
+"name":"SEDA",
+"platforms":{
+"base":"0x306acd0c07c430abbbb2e74ef7bde94f32a898c0",
+"ethereum":"0x14862c03a0caccc1ab328b062e64e31b2a1afcd7",
+"hyperevm":"0x4f96b683714377c38123631f2d17cdf18b3f46a7",
+"hyperliquid":"0x83a0bf54708a0236a49f7301677ffdc2",
+"osmosis":"ibc/956AEF1DA92F70584266E87978C3F30A43B91EE6ABC62F03D097E79F6B99C4D8"
+},
+"symbol":"SEDA",
+"twitter":"sedaprotocol"
 },
 "seeker":{
 "about":"Seeker is building a decentralized mobile ecosystem designed to challenge entrenched mobile incumbents through its TEEPin network architecture and community governance.",
@@ -8976,6 +10774,81 @@
 "symbol":"SHIB",
 "twitter":"shibarium_"
 },
+"sky":{
+"about":"SKY is a governance token, which is like a digital voting share, for Sky Protocol.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"Ethereum Ecosystem",
+"Stablecoin Issuer",
+"Hydration Ecosystem",
+"Governance"
+],
+"exchanges":[
+"azbit",
+"biconomy",
+"binance",
+"binance_us",
+"bingx",
+"bitazza",
+"bitbank",
+"bitfinex",
+"bitget",
+"bitkan",
+"bitrue",
+"bitstamp",
+"bitunix",
+"bitvavo",
+"blofin_spot",
+"btcturk",
+"btse",
+"bybit-eu",
+"bybit_spot",
+"byte-exchange",
+"coinstore",
+"coinw",
+"gate",
+"gdax",
+"hibt",
+"hotcoin_global",
+"huobi",
+"hydradx",
+"indodax",
+"kanga",
+"kcex",
+"kraken",
+"kucoin",
+"levex",
+"luno",
+"metric-ethereum",
+"mxc",
+"okex",
+"ourbit",
+"phemex",
+"pointpay",
+"toko_crypto",
+"toobit",
+"uniswap-v4-ethereum",
+"uniswap_v3",
+"webot",
+"weex",
+"whitebit",
+"xbo_com",
+"xt",
+"young-platform"
+],
+"fetched":1797984258,
+"github":[],
+"homepage":"https://sky.money/",
+"id":"sky",
+"n_tickers":88,
+"name":"Sky",
+"platforms":{
+"ethereum":"0x56072c95faa701256059aa122697b133aded9279",
+"hydration":"asset_registry%2F1000795"
+},
+"symbol":"SKY",
+"twitter":"SkyEcosystem"
+},
 "solana":{
 "about":"Solana is a high-performance Layer 1 blockchain designed for mass adoption by providing a fast, secure, and low-cost environment for decentralized applications.",
 "categories":[
@@ -9075,6 +10948,197 @@
 "symbol":"SOL",
 "twitter":""
 },
+"solayer":{
+"about":"Solayer is developing InfiniSVM, a next-generation, hardware-accelerated blockchain network that can achieve unprecedented throughput, near-zero latency, and robust composability.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"Solana Ecosystem",
+"LSDFi",
+"Restaking",
+"Stablecoin Issuer",
+"YZi Labs (Prev. Binance Labs) Portfolio",
+"Binance HODLer Airdrops",
+"Polychain Capital Portfolio",
+"Buidlpad Launchpad"
+],
+"exchanges":[
+"biconomy",
+"bigone",
+"binance",
+"bingx",
+"bit2me",
+"bitcastle",
+"bitget",
+"bitkan",
+"bitkub",
+"bitrue",
+"bittime",
+"bitunix",
+"bitvenus_spot",
+"blofin_spot",
+"btcc",
+"btcturk",
+"bybit_spot",
+"byte-exchange",
+"cex",
+"coinw",
+"deepcoin",
+"gate",
+"gdax",
+"grovex",
+"kcex",
+"kraken",
+"lbank",
+"mxc",
+"okex",
+"orangex",
+"orca",
+"ourbit",
+"paribu",
+"pointpay",
+"toko_crypto",
+"toobit",
+"upbit",
+"webot",
+"weex",
+"whitebit",
+"xbo_com"
+],
+"fetched":1797984233,
+"github":[
+"https://github.com/solayer-labs"
+],
+"homepage":"https://solayer.org/network",
+"id":"solayer",
+"n_tickers":62,
+"name":"Solayer",
+"platforms":{
+"solana":"LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc"
+},
+"symbol":"LAYER",
+"twitter":"solayer_labs"
+},
+"sonic-3":{
+"about":"Sonic is the highest-performing EVM L1, combining speed, incentives, and world-class infrastructure, powering the next generation of DeFi applications.",
+"categories":[
+"Smart Contract Platform",
+"Layer 1 (L1)",
+"Galaxy Digital Portfolio",
+"Sonic Ecosystem"
+],
+"exchanges":[
+"bigone",
+"binance",
+"bingx",
+"bit2me",
+"bitazza",
+"bitdelta",
+"bitget",
+"bitkan",
+"bitlo",
+"bitrue",
+"bittime",
+"bitunix",
+"bitvavo",
+"bitvenus_spot",
+"blofin_spot",
+"btcc",
+"btcturk",
+"btse",
+"bybit_spot",
+"bydfi",
+"coinup",
+"coinw",
+"digifinex",
+"fameex",
+"gate",
+"gdax",
+"grovex",
+"hibt",
+"hotcoin_global",
+"huobi",
+"kcex",
+"koinpark",
+"kraken",
+"kucoin",
+"lbank",
+"levex",
+"mudrex",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"paribu",
+"pionex",
+"toko_crypto",
+"toobit",
+"vindax",
+"webot",
+"weex",
+"whitebit",
+"xbo_com",
+"xt",
+"young-platform",
+"zoomex"
+],
+"fetched":1797984221,
+"github":[],
+"homepage":"https://soniclabs.com",
+"id":"sonic-3",
+"n_tickers":84,
+"name":"Sonic",
+"platforms":{},
+"symbol":"S",
+"twitter":"SonicLabs"
+},
+"sophon":{
+"about":"What is Sophon? Sophon is an innovative consumer entertainment platform dedicated to onboarding the next generation of crypto users through everyday useful products that monetize and reward the data we all naturally prod.",
+"categories":[
+"Smart Contract Platform",
+"BNB Chain Ecosystem",
+"Polygon Ecosystem",
+"Arbitrum Ecosystem",
+"Ethereum Ecosystem",
+"Layer 2 (L2)",
+"Base Ecosystem",
+"Binance HODLer Airdrops",
+"Binance Alpha Spotlight",
+"Base Native"
+],
+"exchanges":[
+"binance",
+"bitget",
+"bitkan",
+"bitkub",
+"bitunix",
+"coinw",
+"gate",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"ourbit",
+"whitebit"
+],
+"fetched":1797984248,
+"github":[
+"https://github.com/sophon-org"
+],
+"homepage":"https://sophon.xyz/",
+"id":"sophon",
+"n_tickers":18,
+"name":"Sophon",
+"platforms":{
+"arbitrum-one":"0x31dba3c96481fde3cd81c2aaf51f2d8bf618c742",
+"base":"0x31dba3c96481fde3cd81c2aaf51f2d8bf618c742",
+"binance-smart-chain":"0x31dba3c96481fde3cd81c2aaf51f2d8bf618c742",
+"ethereum":"0x6b7774cb12ed7573a7586e7d0e62a2a563ddd3f0",
+"polygon-pos":"0xeb971fd26783f32694dbb392dd7289de23109148",
+"sophon":"0x000000000000000000000000000000000000800a"
+},
+"symbol":"SOPH",
+"twitter":"sophon"
+},
 "spx6900":{
 "about":"SPX6900 is an advanced blockchain cryptography token coin capable of limitless possibilities and scientific utilization..",
 "categories":[
@@ -9149,6 +11213,59 @@
 },
 "symbol":"SPX",
 "twitter":"spx6900"
+},
+"stable-2":{
+"about":"Stable is the first Layer 1 blockchain purpose-built for the USDT ecosystem, leveraging USDT as the native gas token to remove friction from volatile gas fees.",
+"categories":[
+"Infrastructure",
+"Smart Contract Platform",
+"BNB Chain Ecosystem",
+"Layer 1 (L1)",
+"Payment Solutions",
+"Hyperliquid Ecosystem",
+"HyperEVM Ecosystem",
+"Stable Ecosystem"
+],
+"exchanges":[
+"bitfinex",
+"bitget",
+"bithumb",
+"bitkub",
+"bitrue",
+"blofin_spot",
+"btse",
+"bybit_spot",
+"crypto_com",
+"gate",
+"gdax",
+"hotcoin_global",
+"hyperliquid-spot",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mxc",
+"pancakeswap-v3-bsc",
+"uniswap-bsc",
+"upbit",
+"xt"
+],
+"fetched":1797984283,
+"github":[
+"https://github.com/stablelabs/stable/"
+],
+"homepage":"https://www.stable.xyz/",
+"id":"stable-2",
+"n_tickers":32,
+"name":"\u200b\u200bStable",
+"platforms":{
+"binance-smart-chain":"0x011ebe7d75e2c9d1e0bd0be0bef5c36f0a90075f",
+"hyperevm":"0xa51dc81944a15623874981181a99d6c56b20ed56",
+"hyperliquid":"0xec43194f64d555bdaef5afb5b6c6c686",
+"stable":"0x0000000000000000000000000000000000001003"
+},
+"symbol":"STABLE",
+"twitter":"stable"
 },
 "starknet":{
 "about":"StarkNet is a permissionless decentralized Layer 2 (L2) validity rollup, built to allow Ethereum to scale via cryptographic protocols called STARKs, without compromising Ethereum\u2019s core principles of decentralization, tr.",
@@ -9254,6 +11371,41 @@
 },
 "symbol":"STRK",
 "twitter":"Starknet"
+},
+"stbl":{
+"about":"STBL is a decentralized, non-custodial platform built to redefine stablecoin utility by combining yield, transparency, and real-world asset (RWA) backing.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"BNB Chain Ecosystem",
+"Real World Assets (RWA)",
+"Stablecoin Issuer",
+"Binance Alpha Spotlight"
+],
+"exchanges":[
+"biconomy",
+"bingx",
+"blofin_spot",
+"gate",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mxc",
+"ourbit",
+"pancakeswap-v3-bsc",
+"toobit"
+],
+"fetched":1797984266,
+"github":[],
+"homepage":"https://www.stbl.com/",
+"id":"stbl",
+"n_tickers":15,
+"name":"STBL",
+"platforms":{
+"binance-smart-chain":"0x8dedf84656fa932157e27c060d8613824e7979e3"
+},
+"symbol":"STBL",
+"twitter":"stbl_official"
 },
 "stellar":{
 "about":"Stellar is an open-source, decentralized network co-founded in 2014 by Jed McCaleb and Joyce Kim to facilitate the fast and low-cost transfer of value across different currencies and assets globally.",
@@ -9434,6 +11586,67 @@
 },
 "symbol":"GMT",
 "twitter":"stepnofficial"
+},
+"succinct":{
+"about":"",
+"categories":[
+"Infrastructure",
+"Smart Contract Platform",
+"BNB Chain Ecosystem",
+"Ethereum Ecosystem",
+"Zero Knowledge (ZK)",
+"Binance Alpha Spotlight"
+],
+"exchanges":[
+"biconomy",
+"bigone",
+"binance",
+"bingx",
+"bitget",
+"bitkan",
+"bitrue",
+"bittime",
+"bitunix",
+"btcc",
+"bybit_spot",
+"byte-exchange",
+"coinup",
+"crypto_com",
+"gate",
+"gdax",
+"hibt",
+"hotcoin_global",
+"huobi",
+"kcex",
+"kraken",
+"kucoin",
+"lbank",
+"mudrex",
+"mxc",
+"orangex",
+"ourbit",
+"pancakeswap-v3-bsc",
+"toobit",
+"uniswap_v3",
+"webot",
+"weex",
+"whitebit",
+"xt"
+],
+"fetched":1797984256,
+"github":[
+"https://github.com/succinctlabs"
+],
+"homepage":"https://www.succinct.xyz/",
+"id":"succinct",
+"n_tickers":47,
+"name":"Succinct",
+"platforms":{
+"binance-smart-chain":"0x7ddf164cecfddd0f992299d033b5a11279a15929",
+"ethereum":"0x6bef15d938d4e72056ac92ea4bdd0d76b1c4ad29"
+},
+"symbol":"PROVE",
+"twitter":"succinctlabs"
 },
 "sui":{
 "about":"Sui s a Layer 1 blockchain developed by Mysten Labs, a team founded by former lead engineers from Meta\u2019s blockchain research division.",
@@ -10070,6 +12283,73 @@
 "symbol":"XAUT0",
 "twitter":"USDT0_to"
 },
+"the-open-network":{
+"about":"TON (The Open Network) is a general-purpose&nbsp;blockchain that allows developers to build decentralized apps and tokens..",
+"categories":[
+"Smart Contract Platform",
+"BNB Chain Ecosystem",
+"Layer 1 (L1)",
+"Ethereum Ecosystem",
+"Animoca Brands Portfolio",
+"Alleged SEC Securities",
+"DWF Labs Portfolio",
+"TON Ecosystem",
+"Proof of Stake (PoS)",
+"Pantera Capital Portfolio",
+"GMCI Layer 1 Index",
+"GMCI 30 Index",
+"GMCI Index"
+],
+"exchanges":[
+"binance",
+"bit2me",
+"bitfinex",
+"bitget",
+"bitkub",
+"bitrue",
+"bitstamp",
+"btcturk",
+"btse",
+"bybit_spot",
+"bydfi",
+"coinspro",
+"coinstore",
+"crypto_com",
+"dedust",
+"dedust-v2",
+"gate",
+"gdax",
+"hashkey",
+"indodax",
+"kraken",
+"lbank",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"ston_fi",
+"stonfi-v2",
+"tokpie",
+"websea",
+"weex"
+],
+"fetched":1797984300,
+"github":[
+"https://github.com/ton-blockchain/ton",
+"https://github.com/ton-blockchain"
+],
+"homepage":"https://ton.org/",
+"id":"the-open-network",
+"n_tickers":100,
+"name":"Gram (prev. Toncoin)",
+"platforms":{
+"binance-smart-chain":"0x76a797a59ba2c17726896976b7b3747bfd1d220f",
+"ethereum":"0x582d872a1b094fc48f5de31d3b73f2d9be47def1",
+"the-open-network":"EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c"
+},
+"symbol":"GRAM",
+"twitter":"ton_blockchain"
+},
 "the-sandbox":{
 "about":"The Sandbox is a community-driven platform where creators can monetize voxel ASSETS and gaming experiences on the blockchain.",
 "categories":[
@@ -10235,6 +12515,36 @@
 "platforms":{},
 "symbol":"RUNE",
 "twitter":"thorchain"
+},
+"tread-fi":{
+"about":"TREAD is a token used within tread.fi, an algorithmic trading terminal and agentic trading ecosystem for digital asset markets.",
+"categories":[
+"Decentralized Finance (DeFi)",
+"Perpetuals",
+"Ethereum Ecosystem",
+"Hyperliquid Ecosystem",
+"HyperEVM Ecosystem"
+],
+"exchanges":[
+"bitvavo",
+"hyperliquid-spot",
+"kraken",
+"nest",
+"ramses-v3-hyperevm"
+],
+"fetched":1797984314,
+"github":[],
+"homepage":"https://www.tread.fi/",
+"id":"tread-fi",
+"n_tickers":8,
+"name":"Tread.fi",
+"platforms":{
+"ethereum":"0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537",
+"hyperevm":"0xd5ee1c81fe161e985dce6b90713c965f9979cf80",
+"hyperliquid":"0xc03b5b39372b9daa292adc59a8568263"
+},
+"symbol":"TREAD",
+"twitter":"treadfoundation"
 },
 "tron":{
 "about":"TRON is a decentralized blockchain-based operating system designed to accelerate the decentralization of the internet and its underlying infrastructure.",
@@ -10405,6 +12715,30 @@
 },
 "symbol":"TURBO",
 "twitter":"TurboToadToken"
+},
+"turingbitchain":{
+"about":"TBC is a side chain of the Bitcoin .",
+"categories":[
+"Smart Contract Platform",
+"Layer 1 (L1)",
+"Proof of Work (PoW)"
+],
+"exchanges":[
+"gate",
+"lbank",
+"mxc"
+],
+"fetched":1797984317,
+"github":[
+"https://github.com/Turingbitchain/document/"
+],
+"homepage":"https://turingbitchain.io",
+"id":"turingbitchain",
+"n_tickers":3,
+"name":"Turingbitchain",
+"platforms":{},
+"symbol":"TBC",
+"twitter":""
 },
 "uma":{
 "about":"UMA is a decentralized financial contracts platform built to enable Universal Market Access.",
@@ -10718,6 +13052,75 @@
 },
 "symbol":"USUAL",
 "twitter":""
+},
+"venice-token":{
+"about":"Venice boasts an innovative approach to generative AI with its unique privacy architecture, access to competitive features including multiple leading open-source LLM models such as DeepSeek R1, PDFs analysis, and image a.",
+"categories":[
+"Artificial Intelligence (AI)",
+"Base Ecosystem",
+"AI Agents",
+"AI Applications",
+"Binance Alpha Spotlight",
+"Made in USA",
+"Base Native",
+"Venice Ecosystem"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aero-volatile-base",
+"aerodrome-base",
+"aerodrome-slipstream",
+"aerodrome-slipstream-2",
+"aerodrome-slipstream-3",
+"biconomy",
+"bingx",
+"bit2me",
+"bithumb",
+"bitkub",
+"bitstamp",
+"bittime",
+"bitunix",
+"bitvavo",
+"blofin_spot",
+"btcturk",
+"bybit_spot",
+"byte-exchange",
+"coinup",
+"crypto_com",
+"curve-base",
+"digifinex",
+"gate",
+"gdax",
+"hibt",
+"kanga",
+"kcex",
+"kraken",
+"lbank",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"pancakeswap-v2-base",
+"paribu",
+"phemex",
+"thorchain",
+"toobit",
+"uniswap-v3-base",
+"uniswap-v4-base",
+"upbit",
+"weex"
+],
+"fetched":1797984231,
+"github":[],
+"homepage":"https://venice.ai/home",
+"id":"venice-token",
+"n_tickers":74,
+"name":"Venice Token",
+"platforms":{
+"base":"0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf"
+},
+"symbol":"VVV",
+"twitter":"AskVenice"
 },
 "virtual-protocol":{
 "about":"Virtuals Protocol is a launchpad platform launched in 2024 that enables users to create, tokenize, and monetize AI agents for gaming, entertainment, and virtual environments without requiring technical expertise.",
@@ -11234,6 +13637,76 @@
 "symbol":"YGG",
 "twitter":"YieldGuild"
 },
+"zcash":{
+"about":"Zcash is a privacy-focused cryptocurrency that uses trustless zero-knowledge proofs to enable fully encrypted transactions while maintaining blockchain transparency and security.",
+"categories":[
+"Smart Contract Platform",
+"Privacy Coins",
+"Layer 1 (L1)",
+"Zero Knowledge (ZK)",
+"Proof of Work (PoW)",
+"Pantera Capital Portfolio",
+"Made in USA",
+"Coinbase 50 Index",
+"Quantum-Resistant",
+"Privacy"
+],
+"exchanges":[
+"apeswap_bsc",
+"azbit",
+"biconomy",
+"bigone",
+"binance",
+"binance_us",
+"bingx",
+"bitazza",
+"bitbaby-exchange",
+"bitcastle",
+"bitcoin_com",
+"bitdelta",
+"bitfinex",
+"bitget",
+"bitkan",
+"bitrue",
+"bitstamp",
+"byte-exchange",
+"coinw",
+"gate",
+"gdax",
+"gemini",
+"hibt",
+"hitbtc",
+"huobi",
+"hydradx",
+"kanga",
+"kraken",
+"kucoin",
+"niza-global",
+"okex",
+"phemex",
+"pionex",
+"poloniex",
+"toobit",
+"vindax",
+"webot",
+"weex",
+"whitebit",
+"xbo_com",
+"xt"
+],
+"fetched":1797984271,
+"github":[
+"https://github.com/zcash/zcash",
+"https://github.com/zcash/librustzcash"
+],
+"homepage":"https://zcash.com/",
+"id":"zcash",
+"n_tickers":79,
+"name":"Zcash",
+"platforms":{},
+"symbol":"ZEC",
+"twitter":"zcash"
+},
 "zencash":{
 "about":"What is the project about?&nbsp;  Horizen is a modular privacy-first platform designed to make privacy technology, such as zero-knowledge proofs and TEEs accessible and usable across the web.",
 "categories":[
@@ -11286,6 +13759,59 @@
 },
 "symbol":"ZEN",
 "twitter":"horizenglobal"
+},
+"zero-gravity":{
+"about":"The 0G protocol is Web3\u2019s largest deAIOS and L1 ecosystem; infinitely scalable infrastructure comprised of an L1 (EVM) modular blockchain, low cost/ultra fast storage, verifiable AI compute, generative agents, AI Data av.",
+"categories":[
+"Artificial Intelligence (AI)",
+"Infrastructure",
+"Smart Contract Platform",
+"Layer 1 (L1)",
+"Ethereum Ecosystem",
+"Binance HODLer Airdrops",
+"Binance Alpha Spotlight",
+"AI Framework"
+],
+"exchanges":[
+"biconomy",
+"binance",
+"bitget",
+"bitkan",
+"bitrue",
+"bitunix",
+"bitvavo",
+"btcturk",
+"bybit_spot",
+"coinstore",
+"coinup",
+"coinw",
+"gate",
+"hibt",
+"huobi",
+"kcex",
+"kraken",
+"lbank",
+"levex",
+"mudrex",
+"mxc",
+"orangex",
+"ourbit",
+"paribu",
+"xt"
+],
+"fetched":1797984216,
+"github":[
+"https://github.com/0gfoundation"
+],
+"homepage":"https://www.0gfoundation.ai/",
+"id":"zero-gravity",
+"n_tickers":38,
+"name":"0G",
+"platforms":{
+"ethereum":"0x4b948d64de1f71fcd12fb586f4c776421a35b3ee"
+},
+"symbol":"0G",
+"twitter":"0G_Foundation"
 },
 "zetachain":{
 "about":"ZetaChain builds ZetaLabs, financial intelligence and private AI for crypto, stocks and prediction markets.",
@@ -11429,6 +13955,77 @@
 },
 "symbol":"ZK",
 "twitter":"zksync"
+},
+"zora":{
+"about":"",
+"categories":[
+"Infrastructure",
+"Media",
+"Smart Contract Platform",
+"SocialFi",
+"NFT",
+"Launchpad",
+"Layer 2 (L2)",
+"Base Ecosystem",
+"Coinbase Ventures Portfolio",
+"Zora Ecosystem",
+"Binance Alpha Spotlight",
+"Base Native"
+],
+"exchanges":[
+"aero-slipstream-base",
+"aerodrome-slipstream",
+"biconomy",
+"bigone",
+"bitget",
+"bithumb",
+"bitkub",
+"bitrue",
+"bitstamp",
+"bittime",
+"bitunix",
+"blofin_spot",
+"btcturk",
+"btse",
+"bybit_spot",
+"cex",
+"coinone",
+"coinstore",
+"coinw",
+"crypto_com",
+"gate",
+"gdax",
+"grovex",
+"hibt",
+"hydrex-integral",
+"indodax",
+"kanga",
+"kcex",
+"kraken",
+"lbank",
+"mudrex",
+"mxc",
+"okex",
+"orangex",
+"ourbit",
+"paribu",
+"toobit",
+"uniswap-v3-base",
+"uniswap-v4-base",
+"upbit",
+"weex"
+],
+"fetched":1797984243,
+"github":[],
+"homepage":"https://zora.co/",
+"id":"zora",
+"n_tickers":67,
+"name":"Zora",
+"platforms":{
+"base":"0x1111111111166b7fe7bd91427724b487980afc69"
+},
+"symbol":"ZORA",
+"twitter":"zora"
 }
 },
 "github":{
@@ -11440,6 +14037,10 @@
 "n":100,
 "t":1797874513
 },
+"berachain-bera":{
+"n":0,
+"t":1797984329
+},
 "big-time":{
 "n":0,
 "t":1797874490
@@ -11447,6 +14048,10 @@
 "bio-protocol":{
 "n":20,
 "t":1797874528
+},
+"bitcoin-cash-sv":{
+"n":9,
+"t":1797984319
 },
 "bonk":{
 "n":0,
@@ -11492,6 +14097,10 @@
 "n":26,
 "t":1797874495
 },
+"floki":{
+"n":0,
+"t":1797984323
+},
 "gala":{
 "n":100,
 "t":1797874505
@@ -11499,6 +14108,10 @@
 "grass":{
 "n":0,
 "t":1797874518
+},
+"griffain":{
+"n":0,
+"t":1797984327
 },
 "immutable-x":{
 "n":134,
@@ -11523,6 +14136,10 @@
 "monad":{
 "n":0,
 "t":1797874548
+},
+"nillion":{
+"n":63,
+"t":1797984331
 },
 "notcoin":{
 "n":65,
@@ -11560,6 +14177,10 @@
 "n":300,
 "t":1797874487
 },
+"sushi":{
+"n":46,
+"t":1797984320
+},
 "syrup":{
 "n":46,
 "t":1797874535
@@ -11576,6 +14197,10 @@
 "n":0,
 "t":1797874555
 },
+"usual":{
+"n":0,
+"t":1797984326
+},
 "virtual-protocol":{
 "n":211,
 "t":1797874523
@@ -11587,6 +14212,10 @@
 "wormhole":{
 "n":48,
 "t":1797874511
+},
+"zero-gravity":{
+"n":215,
+"t":1797984334
 },
 "zetachain":{
 "n":7,
@@ -11611,6 +14240,10 @@
 "r":null,
 "t":1797874513
 },
+"berachain-bera":{
+"r":null,
+"t":1797984329
+},
 "big-time":{
 "r":{
 "chain":"ethereum",
@@ -11623,6 +14256,10 @@
 "bio-protocol":{
 "r":null,
 "t":1797874530
+},
+"bitcoin-cash-sv":{
+"r":null,
+"t":1797984319
 },
 "bonk":{
 "r":{
@@ -11709,6 +14346,17 @@
 },
 "t":1797874496
 },
+"floki":{
+"r":{
+"chain":"ethereum",
+"hard":[
+"pemilik bisa mengubah saldo holder"
+],
+"top10":0.123,
+"warn":[]
+},
+"t":1797984324
+},
 "gala":{
 "r":{
 "chain":"ethereum",
@@ -11731,6 +14379,17 @@
 ]
 },
 "t":1797874519
+},
+"griffain":{
+"r":{
+"chain":"solana",
+"hard":[],
+"top10":0.523,
+"warn":[
+"10 dompet teratas memegang 52% supply"
+]
+},
+"t":1797984329
 },
 "immutable-x":{
 "r":{
@@ -11767,6 +14426,17 @@
 "monad":{
 "r":null,
 "t":1797874548
+},
+"nillion":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":0,
+"warn":[
+"kontrak proxy (bisa di-upgrade)"
+]
+},
+"t":1797984332
 },
 "notcoin":{
 "r":null,
@@ -11816,6 +14486,17 @@
 "r":null,
 "t":1797874487
 },
+"sushi":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":0.319,
+"warn":[
+"supply masih bisa dicetak (mint)"
+]
+},
+"t":1797984321
+},
 "syrup":{
 "r":null,
 "t":1797874537
@@ -11831,6 +14512,17 @@
 "useless-3":{
 "r":null,
 "t":1797874558
+},
+"usual":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":0.298,
+"warn":[
+"kontrak proxy (bisa di-upgrade)"
+]
+},
+"t":1797984327
 },
 "virtual-protocol":{
 "r":{
@@ -11857,6 +14549,15 @@
 ]
 },
 "t":1797874512
+},
+"zero-gravity":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":0.008,
+"warn":[]
+},
+"t":1797984335
 },
 "zetachain":{
 "r":{
