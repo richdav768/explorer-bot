@@ -132,6 +132,7 @@
 "SNX":"havven",
 "SOL":"solana",
 "SOPH":"sophon",
+"SPOT:BASED":"based-one",
 "SPOT:DRV":"derive",
 "SPOT:EQANT":"anthropic-eqx-tokenized-stock",
 "SPOT:HPENGU":null,
@@ -1614,6 +1615,62 @@
 },
 "symbol":"BRETT",
 "twitter":"BasedBrett"
+},
+"based-one":{
+"about":"Based is a financial superapp built on Hyperliquid that lets users trade crypto, equities, and commodities from a single interface, fund accounts directly from bank accounts or credit cards, and spend balances at over 10.",
+"categories":[
+"Decentralized Exchange (DEX)",
+"Decentralized Finance (DeFi)",
+"BNB Chain Ecosystem",
+"Derivatives",
+"Perpetuals",
+"Ethereum Ecosystem",
+"Hyperliquid Ecosystem",
+"Binance Alpha Spotlight",
+"HyperEVM Ecosystem",
+"Prediction Market Tools"
+],
+"exchanges":[
+"biconomy",
+"bingx",
+"bithumb",
+"bitkan",
+"bitrue",
+"bitunix",
+"blofin_spot",
+"btcc",
+"bybit_spot",
+"coinw",
+"crypto_com",
+"digifinex",
+"gdax",
+"hyperliquid-spot",
+"kraken",
+"mxc",
+"okex",
+"ourbit",
+"pancakeswap-infinity-clmm",
+"toobit",
+"uniswap-bsc",
+"uniswap-v4-ethereum",
+"webot",
+"whitebit",
+"xbo_com"
+],
+"fetched":1798070589,
+"github":[],
+"homepage":"https://based.one/",
+"id":"based-one",
+"n_tickers":39,
+"name":"Based",
+"platforms":{
+"binance-smart-chain":"0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+"ethereum":"0x4f2b33840227ddd0e28da8d4185d6fa07adfed87",
+"hyperevm":"0x053f6755320d06b8fd6675581b0475b2e32399b1",
+"hyperliquid":"0xbe946bd7862245615d6729ec5b67cc7e"
+},
+"symbol":"BASED",
+"twitter":"BasedOneX"
 },
 "berachain-bera":{
 "about":"The gas token of Berachain.",
@@ -14037,6 +14094,14 @@
 "n":100,
 "t":1797874513
 },
+"aztec":{
+"n":0,
+"t":1798070598
+},
+"based-one":{
+"n":0,
+"t":1798070599
+},
 "berachain-bera":{
 "n":0,
 "t":1797984329
@@ -14125,6 +14190,10 @@
 "n":93,
 "t":1797874543
 },
+"megaeth":{
+"n":76,
+"t":1798070598
+},
 "memecoin-2":{
 "n":0,
 "t":1797874496
@@ -14132,6 +14201,10 @@
 "meteora":{
 "n":0,
 "t":1797874548
+},
+"mina-protocol":{
+"n":100,
+"t":1798070593
 },
 "monad":{
 "n":0,
@@ -14184,6 +14257,10 @@
 "syrup":{
 "n":46,
 "t":1797874535
+},
+"tellor":{
+"n":39,
+"t":1798070591
 },
 "terra-luna":{
 "n":28,
@@ -14239,6 +14316,32 @@
 "arweave":{
 "r":null,
 "t":1797874513
+},
+"aztec":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":1.0,
+"warn":[
+"supply masih bisa dicetak (mint)",
+"10 dompet teratas memegang 100% supply"
+]
+},
+"t":1798070599
+},
+"based-one":{
+"r":{
+"chain":"ethereum",
+"hard":[
+"pemilik bisa mengubah saldo holder"
+],
+"top10":1.0,
+"warn":[
+"supply masih bisa dicetak (mint)",
+"10 dompet teratas memegang 100% supply"
+]
+},
+"t":1798070601
 },
 "berachain-bera":{
 "r":null,
@@ -14410,6 +14513,10 @@
 "r":null,
 "t":1797874545
 },
+"megaeth":{
+"r":null,
+"t":1798070598
+},
 "memecoin-2":{
 "r":{
 "chain":"ethereum",
@@ -14422,6 +14529,10 @@
 "meteora":{
 "r":null,
 "t":1797874549
+},
+"mina-protocol":{
+"r":null,
+"t":1798070593
 },
 "monad":{
 "r":null,
@@ -14500,6 +14611,18 @@
 "syrup":{
 "r":null,
 "t":1797874537
+},
+"tellor":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":0.534,
+"warn":[
+"kontrak proxy (bisa di-upgrade)",
+"10 dompet teratas memegang 53% supply"
+]
+},
+"t":1798070592
 },
 "terra-luna":{
 "r":null,
