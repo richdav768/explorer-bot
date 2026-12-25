@@ -138,12 +138,14 @@
 "SPOT:HPENGU":null,
 "SPOT:HXMR":null,
 "SPOT:KNTQ":"kinetiq",
+"SPOT:LAMA":null,
 "SPOT:NVDAX":"nvidia-xstock",
 "SPOT:ONEAR":null,
 "SPOT:QQQX":"nasdaq-xstock",
 "SPOT:SEDA":"seda-2",
 "SPOT:TBC":"turingbitchain",
 "SPOT:TREAD":"tread-fi",
+"SPOT:WBRL":"brazilian-real",
 "SPOT:XAUT0":"tether-gold-tokens",
 "SPOT:XMR2":null,
 "SPX":"spx6900",
@@ -2570,6 +2572,51 @@
 },
 "symbol":"BOME",
 "twitter":"Darkfarms1"
+},
+"brazilian-real":{
+"about":"wBRL is a fully collateralized stablecoin pegged 1:1 to the Brazilian real (BRL).",
+"categories":[
+"Stablecoins",
+"BNB Chain Ecosystem",
+"Polygon Ecosystem",
+"Gnosis Chain Ecosystem",
+"Celo Ecosystem",
+"Ethereum Ecosystem",
+"Base Ecosystem",
+"Fiat-backed Stablecoin",
+"World Chain Ecosystem",
+"HyperEVM Ecosystem",
+"Tempo Ecosystem",
+"Arc Ecosystem"
+],
+"exchanges":[
+"hyperliquid-spot",
+"uniswap-v4-base",
+"uniswap-v4-bsc",
+"uniswap-v4-celo",
+"uniswap-v4-ethereum",
+"uniswap-v4-polygon"
+],
+"fetched":1798156998,
+"github":[],
+"homepage":"https://ripio.com/es/criptos/stablecoins-locales",
+"id":"brazilian-real",
+"n_tickers":10,
+"name":"Brazilian real",
+"platforms":{
+"arc":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"base":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"binance-smart-chain":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"celo":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"ethereum":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"hyperevm":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"polygon-pos":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"tempo":"0x20c000000000000000000000300f15a4e574af99",
+"world-chain":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
+"xdai":"0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0"
+},
+"symbol":"WBRL",
+"twitter":"RipioApp"
 },
 "canton-network":{
 "about":"Canton Coin (CC), the network\u2019s native utility token, was designed to reward real network usage over speculation.",
@@ -14194,6 +14241,10 @@
 "n":76,
 "t":1798070598
 },
+"melania-meme":{
+"n":0,
+"t":1798157007
+},
 "memecoin-2":{
 "n":0,
 "t":1797874496
@@ -14262,6 +14313,10 @@
 "n":39,
 "t":1798070591
 },
+"tensor":{
+"n":0,
+"t":1798157004
+},
 "terra-luna":{
 "n":28,
 "t":1797874504
@@ -14290,6 +14345,10 @@
 "n":48,
 "t":1797874511
 },
+"zencash":{
+"n":46,
+"t":1798157002
+},
 "zero-gravity":{
 "n":215,
 "t":1797984334
@@ -14301,6 +14360,10 @@
 "zksync":{
 "n":2,
 "t":1797874517
+},
+"zora":{
+"n":0,
+"t":1798157009
 }
 },
 "goplus":{
@@ -14517,6 +14580,17 @@
 "r":null,
 "t":1798070598
 },
+"melania-meme":{
+"r":{
+"chain":"solana",
+"hard":[],
+"top10":0.905,
+"warn":[
+"10 dompet teratas memegang 91% supply"
+]
+},
+"t":1798157008
+},
 "memecoin-2":{
 "r":{
 "chain":"ethereum",
@@ -14624,6 +14698,18 @@
 },
 "t":1798070592
 },
+"tensor":{
+"r":{
+"chain":"solana",
+"hard":[],
+"top10":0.75,
+"warn":[
+"supply masih bisa dicetak (mint authority aktif)",
+"10 dompet teratas memegang 75% supply"
+]
+},
+"t":1798157006
+},
 "terra-luna":{
 "r":null,
 "t":1797874504
@@ -14673,6 +14759,17 @@
 },
 "t":1797874512
 },
+"zencash":{
+"r":{
+"chain":"base",
+"hard":[],
+"top10":0.406,
+"warn":[
+"supply masih bisa dicetak (mint)"
+]
+},
+"t":1798157003
+},
 "zero-gravity":{
 "r":{
 "chain":"ethereum",
@@ -14701,6 +14798,17 @@
 ]
 },
 "t":1797874518
+},
+"zora":{
+"r":{
+"chain":"base",
+"hard":[],
+"top10":0.553,
+"warn":[
+"10 dompet teratas memegang 55% supply"
+]
+},
+"t":1798157010
 }
 }
 }
