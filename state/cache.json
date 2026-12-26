@@ -14301,6 +14301,10 @@
 "n":300,
 "t":1797874487
 },
+"superfarm":{
+"n":0,
+"t":1798243393
+},
 "sushi":{
 "n":46,
 "t":1797984320
@@ -14670,6 +14674,17 @@
 "sei-network":{
 "r":null,
 "t":1797874487
+},
+"superfarm":{
+"r":{
+"chain":"ethereum",
+"hard":[],
+"top10":0.094,
+"warn":[
+"supply masih bisa dicetak (mint)"
+]
+},
+"t":1798243394
 },
 "sushi":{
 "r":{
